@@ -1,0 +1,17 @@
+.postman/
+postman
+
+.env
+*.env
+!.env.example
+
+# Dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
