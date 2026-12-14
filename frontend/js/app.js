@@ -49,7 +49,7 @@ render();
 
 // API rawg
 
-const RAWG_KEY = "5cce0c346656434db1b2a4e68f15f9ea";
+const RAWG_KEY = "Key or something"; // i dont know but its works
 
 async function searchGames(query) {
   const url = `https://api.rawg.io/api/games?key=${RAWG_KEY}&search=${encodeURIComponent(query)}&page_size=5`;
@@ -81,7 +81,7 @@ function renderSearchResults(results) {
     info.textContent = `${game.name} (${game.released ?? "N/A"}) | ${genres} | ~${game.playtime}h`;
 
     const addButton = document.createElement("button");
-    addButton.textContent = "➕ Add to library";
+    addButton.textContent = "+ Add to library";
     addButton.onclick = () => {
       games.push({ name: game.name, note: "", cover: game.background_image });
       save();
